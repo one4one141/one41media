@@ -6,19 +6,17 @@
   <title>Luke Smith · one41media — Websites, Apps & Design</title>
   <meta name="description" content="Independent website & graphic designer specialising in web apps, iOS app design, and high-converting business websites. Cornwall-based." />
   <meta name="theme-color" content="#f8f9fc" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%236366f1'/><text x='50' y='68' font-size='42' font-weight='700' fill='white' text-anchor='middle' font-family='system-ui'>41</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%234f46e5'/><text x='50' y='68' font-size='42' font-weight='700' fill='white' text-anchor='middle' font-family='system-ui'>41</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <!-- Navigation -->
   <header class="site-header">
     <div class="container nav-inner">
       <a href="#top" class="logo">
-        <span class="logo-mark">41</span>
-        <span class="logo-text">one41media</span>
+        <img src="images/logo-full.png" alt="one41media" class="logo-full" />
       </a>
       <nav class="nav-links">
         <a href="#work">Work</a>
@@ -61,7 +59,7 @@
         <div class="hero-visual">
           <div class="hero-card hero-card-1">
             <div class="card-label">Business sites</div>
-            <div class="card-title">Apex · Howard Farm · SRD</div>
+            <div class="card-title">TTE Global · Apex · Howard Farm</div>
           </div>
           <div class="hero-card hero-card-2">
             <div class="card-label">Web apps</div>
@@ -75,7 +73,7 @@
       </div>
     </section>
 
-    <!-- Featured Projects -->
+    <!-- Work -->
     <section id="work" class="section work">
       <div class="container">
         <div class="section-header">
@@ -84,9 +82,41 @@
           <p class="section-lead">Real client websites and functional web apps — designed and built end-to-end.</p>
         </div>
 
+        <!-- Filter -->
+        <div class="project-filters" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="website" aria-selected="false">Websites</button>
+          <button class="filter-btn" data-filter="webapp" aria-selected="false">Web Apps</button>
+          <button class="filter-btn" data-filter="tool" aria-selected="false">Tools</button>
+        </div>
+
         <div class="projects-grid">
-          <!-- Apex -->
-          <article class="project-card featured">
+
+          <!-- 1. TTE Global -->
+          <article class="project-card featured" data-type="website">
+            <div class="project-preview">
+              <img src="images/tteglobal-home.jpg" alt="TTE Global / Sharp Motorsport website" loading="lazy" />
+              <div class="preview-overlay">
+                <span class="preview-badge">Major client</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag">E-commerce</span>
+                <span class="tag">Performance motorsport</span>
+              </div>
+              <h3>TTE Global</h3>
+              <p>Full website for TheTurboEngineers / Sharp Motorsport — performance turbochargers and software for Porsche, AMG and more. Product catalogue, vehicle fitment and dealer-facing experience.</p>
+              <p class="project-result">Major client site for a leading performance motorsport parts brand.</p>
+              <div class="project-links">
+                <a href="https://tteglobal.com/" target="_blank" rel="noopener" class="btn btn-sm">View live</a>
+                <a href="https://one4one141.github.io/TTE-fitment-finder/" target="_blank" rel="noopener" class="link-arrow">Fitment tool</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Apex -->
+          <article class="project-card featured" data-type="website">
             <div class="project-preview">
               <img src="images/apex.png" alt="Apex Access Scaffolding website" loading="lazy" />
               <div class="preview-overlay">
@@ -99,7 +129,8 @@
                 <span class="tag">HTML / CSS / JS</span>
               </div>
               <h3>Apex Access Scaffolding</h3>
-              <p>High-impact marketing site for a Cornwall & Devon scaffolding company. Bold dark aesthetic, clear CTAs, project gallery and mobile-first experience.</p>
+              <p>High-impact marketing site for a Cornwall &amp; Devon scaffolding company. Bold dark aesthetic, clear CTAs, project gallery and mobile-first experience.</p>
+              <p class="project-result">Designed &amp; built for a local trade business — strong CTAs and project proof.</p>
               <div class="project-links">
                 <a href="https://apexaccessscaffolding.com/" target="_blank" rel="noopener" class="btn btn-sm">View live</a>
                 <a href="https://github.com/one4one141/Apex" target="_blank" rel="noopener" class="link-arrow">GitHub</a>
@@ -107,8 +138,8 @@
             </div>
           </article>
 
-          <!-- Howard Farm -->
-          <article class="project-card featured">
+          <!-- 3. Howard Farm -->
+          <article class="project-card featured" data-type="website">
             <div class="project-preview">
               <img src="images/howard.png" alt="Howard Farm Cottages website" loading="lazy" />
               <div class="preview-overlay">
@@ -122,6 +153,7 @@
               </div>
               <h3>Howard Farm Cottages</h3>
               <p>Elegant self-catering cottages site near Bude. Soft colour palette, cottage pages, amenities and direct booking flow designed for conversion.</p>
+              <p class="project-result">Hospitality site focused on bookings and guest trust near Bude, Cornwall.</p>
               <div class="project-links">
                 <a href="https://howardfarm.co.uk/" target="_blank" rel="noopener" class="btn btn-sm">View live</a>
                 <a href="https://github.com/one4one141/HowardFarm" target="_blank" rel="noopener" class="link-arrow">GitHub</a>
@@ -129,8 +161,8 @@
             </div>
           </article>
 
-          <!-- TTE Fitment Finder -->
-          <article class="project-card">
+          <!-- 4. TTE Fitment Finder -->
+          <article class="project-card" data-type="tool">
             <div class="project-preview">
               <img src="images/tte.png" alt="TTE Fitment Finder tool" loading="lazy" />
               <div class="preview-overlay">
@@ -143,7 +175,8 @@
                 <span class="tag">JavaScript</span>
               </div>
               <h3>TTE Fitment Finder</h3>
-              <p>Performance motorsport parts configurator. Select make → model → engine and instantly see compatible turbo and software options for Sharp Motorsport / TTE Global.</p>
+              <p>Interactive fitment tool built for TTE Global / Sharp Motorsport. Select make → model → engine and instantly see compatible turbo upgrades and performance software.</p>
+              <p class="project-result">Product tool that helps customers find the right turbo and software for their car.</p>
               <div class="project-links">
                 <a href="https://one4one141.github.io/TTE-fitment-finder/" target="_blank" rel="noopener" class="btn btn-sm">Try the tool</a>
                 <a href="https://github.com/one4one141/TTE-fitment-finder" target="_blank" rel="noopener" class="link-arrow">GitHub</a>
@@ -151,30 +184,8 @@
             </div>
           </article>
 
-          <!-- FitDaily -->
-          <article class="project-card">
-            <div class="project-preview">
-              <img src="images/fitdaily.png" alt="FitDaily exercise tracker app" loading="lazy" />
-              <div class="preview-overlay">
-                <span class="preview-badge">Web App</span>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="tag">Health & Fitness</span>
-                <span class="tag">PWA-ready</span>
-              </div>
-              <h3>FitDaily</h3>
-              <p>Clean daily exercise tracker. Log sit-ups, push-ups and squats, track streaks, weekly goals and progress — all stored locally with a calm, focused interface.</p>
-              <div class="project-links">
-                <a href="https://one4one141.github.io/fitdaily/" target="_blank" rel="noopener" class="btn btn-sm">Open app</a>
-                <a href="https://github.com/one4one141/fitdaily" target="_blank" rel="noopener" class="link-arrow">GitHub</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Pole Tracker -->
-          <article class="project-card">
+          <!-- 5. Pole Tracker -->
+          <article class="project-card" data-type="webapp">
             <div class="project-preview">
               <img src="images/pole-tracker.png" alt="Pole Tracker field app" loading="lazy" />
               <div class="preview-overlay">
@@ -188,6 +199,7 @@
               </div>
               <h3>Pole Tracker</h3>
               <p>Shared field operations app for tracking poles. Spreadsheet upload, British National Grid references, map markers, searchable lists and collaborative status/notes editing.</p>
+              <p class="project-result">Field tool used for shared pole tracking with spreadsheet import and maps.</p>
               <div class="project-links">
                 <a href="https://one4one141.github.io/pole-tracker/" target="_blank" rel="noopener" class="btn btn-sm">View app</a>
                 <a href="https://github.com/one4one141/pole-tracker" target="_blank" rel="noopener" class="link-arrow">GitHub</a>
@@ -195,8 +207,31 @@
             </div>
           </article>
 
-          <!-- Link41 -->
-          <article class="project-card">
+          <!-- 6. FitDaily -->
+          <article class="project-card" data-type="webapp">
+            <div class="project-preview">
+              <img src="images/fitdaily.png" alt="FitDaily exercise tracker app" loading="lazy" />
+              <div class="preview-overlay">
+                <span class="preview-badge">Web App</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag">Health &amp; Fitness</span>
+                <span class="tag">PWA-ready</span>
+              </div>
+              <h3>FitDaily</h3>
+              <p>Clean daily exercise tracker. Log sit-ups, push-ups and squats, track streaks, weekly goals and progress — all stored locally with a calm, focused interface.</p>
+              <p class="project-result">Simple daily habit app with streaks, goals and local progress tracking.</p>
+              <div class="project-links">
+                <a href="https://one4one141.github.io/fitdaily/" target="_blank" rel="noopener" class="btn btn-sm">Open app</a>
+                <a href="https://github.com/one4one141/fitdaily" target="_blank" rel="noopener" class="link-arrow">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Link41 -->
+          <article class="project-card" data-type="webapp">
             <div class="project-preview">
               <img src="images/link41.png" alt="Link41 link shortener" loading="lazy" />
               <div class="preview-overlay">
@@ -210,6 +245,7 @@
               </div>
               <h3>Link41</h3>
               <p>Modern link-shortening product landing and dashboard concept. Clean short links, QR codes, click analytics and a polished multi-page marketing experience.</p>
+              <p class="project-result">Product-style UI for short links, QR codes and click analytics.</p>
               <div class="project-links">
                 <a href="https://one4one141.github.io/link41/" target="_blank" rel="noopener" class="btn btn-sm">View site</a>
                 <a href="https://github.com/one4one141/link41" target="_blank" rel="noopener" class="link-arrow">GitHub</a>
@@ -217,30 +253,8 @@
             </div>
           </article>
 
-          <!-- Ivy's Adventures -->
-          <article class="project-card">
-            <div class="project-preview">
-              <img src="images/ivy.png" alt="Ivy's Adventures game" loading="lazy" />
-              <div class="preview-overlay">
-                <span class="preview-badge">Interactive game</span>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="tag">JavaScript</span>
-                <span class="tag">Game UI</span>
-              </div>
-              <h3>Ivy’s Adventures</h3>
-              <p>Delightful “find Ivy” hidden-object game. Soft pastel illustration style, multiple levels, timer and attempt tracking — perfect example of playful interactive design.</p>
-              <div class="project-links">
-                <a href="https://one4one141.github.io/ivys-adventures/" target="_blank" rel="noopener" class="btn btn-sm">Play game</a>
-                <a href="https://github.com/one4one141/ivys-adventures" target="_blank" rel="noopener" class="link-arrow">GitHub</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- SRD -->
-          <article class="project-card">
+          <!-- 8. SRD -->
+          <article class="project-card" data-type="website">
             <div class="project-preview">
               <img src="images/srd.png" alt="SRD Bricklaying website" loading="lazy" />
               <div class="preview-overlay">
@@ -253,7 +267,8 @@
                 <span class="tag">HTML / CSS</span>
               </div>
               <h3>SRD Bricklaying</h3>
-              <p>Strong, straightforward site for a local bricklaying company covering Devon & Cornwall. Clear hierarchy, contact-focused CTAs and service pages.</p>
+              <p>Strong, straightforward site for a local bricklaying company covering Devon &amp; Cornwall. Clear hierarchy, contact-focused CTAs and service pages.</p>
+              <p class="project-result">Trade website built to generate enquiries across Devon and Cornwall.</p>
               <div class="project-links">
                 <a href="https://one4one141.github.io/SRD/" target="_blank" rel="noopener" class="btn btn-sm">View live</a>
                 <a href="https://github.com/one4one141/SRD" target="_blank" rel="noopener" class="link-arrow">GitHub</a>
@@ -261,8 +276,31 @@
             </div>
           </article>
 
-          <!-- one41media -->
-          <article class="project-card">
+          <!-- 9. Ivy's Adventures -->
+          <article class="project-card" data-type="tool">
+            <div class="project-preview">
+              <img src="images/ivy.png" alt="Ivy's Adventures game" loading="lazy" />
+              <div class="preview-overlay">
+                <span class="preview-badge">Interactive game</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag">JavaScript</span>
+                <span class="tag">Game UI</span>
+              </div>
+              <h3>Ivy’s Adventures</h3>
+              <p>Delightful “find Ivy” hidden-object game. Soft pastel illustration style, multiple levels, timer and attempt tracking — playful interactive design.</p>
+              <p class="project-result">Playful interactive game with levels, timer and find-the-character gameplay.</p>
+              <div class="project-links">
+                <a href="https://one4one141.github.io/ivys-adventures/" target="_blank" rel="noopener" class="btn btn-sm">Play game</a>
+                <a href="https://github.com/one4one141/ivys-adventures" target="_blank" rel="noopener" class="link-arrow">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. one41media -->
+          <article class="project-card" data-type="website">
             <div class="project-preview">
               <img src="images/one41media.png" alt="one41media portfolio site" loading="lazy" />
               <div class="preview-overlay">
@@ -275,13 +313,15 @@
                 <span class="tag">Design system</span>
               </div>
               <h3>one41media</h3>
-              <p>My own design & development brand site. Dark cinematic aesthetic, featured case studies and a clear presentation of services across websites, apps and graphic design.</p>
+              <p>My design &amp; development brand site. Dark cinematic aesthetic, featured case studies and a clear presentation of services across websites, apps and graphic design.</p>
+              <p class="project-result">Brand site showcasing services and selected design work.</p>
               <div class="project-links">
                 <a href="https://one4one141.github.io/one41media/" target="_blank" rel="noopener" class="btn btn-sm">View site</a>
                 <a href="https://github.com/one4one141/one41media" target="_blank" rel="noopener" class="link-arrow">GitHub</a>
               </div>
             </div>
           </article>
+
         </div>
       </div>
     </section>
@@ -296,7 +336,7 @@
         <div class="skills-grid">
           <div class="skill-card">
             <div class="skill-icon">✦</div>
-            <h3>Website Design & Build</h3>
+            <h3>Website Design &amp; Build</h3>
             <p>Modern, conversion-focused marketing sites for trades, hospitality and specialist businesses. Clean HTML/CSS/JS, responsive, fast, and easy to maintain.</p>
           </div>
           <div class="skill-card">
@@ -311,7 +351,7 @@
           </div>
           <div class="skill-card">
             <div class="skill-icon">▣</div>
-            <h3>Graphic & Visual Design</h3>
+            <h3>Graphic &amp; Visual Design</h3>
             <p>Brand-aligned visuals, marketing assets and strong visual systems that make products and businesses feel premium.</p>
           </div>
         </div>
@@ -362,9 +402,25 @@
         <p class="eyebrow">CONTACT</p>
         <h2>Let’s build something</h2>
         <p class="section-lead">Have a website, web app or design project in mind? I’d love to hear about it.</p>
+
+        <div class="contact-methods">
+          <a href="mailto:budeluke@gmail.com?subject=Project%20enquiry" class="contact-method">
+            <span class="contact-method-label">Email</span>
+            <span class="contact-method-value">budeluke@gmail.com</span>
+          </a>
+          <a href="https://github.com/one4one141" target="_blank" rel="noopener" class="contact-method">
+            <span class="contact-method-label">GitHub</span>
+            <span class="contact-method-value">one4one141</span>
+          </a>
+          <a href="https://one4one141.github.io/one41media/" target="_blank" rel="noopener" class="contact-method">
+            <span class="contact-method-label">Brand site</span>
+            <span class="contact-method-value">one41media</span>
+          </a>
+        </div>
+
         <div class="contact-actions">
-          <a href="https://github.com/one4one141" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
-          <a href="https://one4one141.github.io/one41media/" target="_blank" rel="noopener" class="btn btn-ghost">one41media site</a>
+          <a href="mailto:budeluke@gmail.com?subject=Project%20enquiry" class="btn btn-primary">Email me</a>
+          <a href="https://github.com/one4one141" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
         </div>
       </div>
     </section>
@@ -373,8 +429,8 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <span class="logo-mark">41</span>
-        <span>one41media · Luke Smith</span>
+        <img src="images/logo-full.png" alt="one41media" class="logo-full-footer" />
+        <span class="footer-tag">· Luke Smith</span>
       </div>
       <p>Independent software development, web applications and creative digital projects.</p>
       <p class="copyright">© 2026 one41media. Built to showcase real work.</p>

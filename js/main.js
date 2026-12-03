@@ -17,7 +17,7 @@ if (toggle && navLinks) {
       navLinks.style.display = 'flex';
       navLinks.style.flexDirection = 'column';
       navLinks.style.position = 'absolute';
-      navLinks.style.top = '64px';
+      navLinks.style.top = '76px';
       navLinks.style.left = '0';
       navLinks.style.right = '0';
       navLinks.style.background = 'rgba(248,249,252,0.98)';
@@ -29,12 +29,10 @@ if (toggle && navLinks) {
   });
 }
 
-// Close on link click (mobile)
 document.querySelectorAll('.nav-links a').forEach(link => {
   link.addEventListener('click', closeMobileNav);
 });
 
-// Reset styles when going back to desktop
 window.addEventListener('resize', () => {
   if (window.innerWidth > 640 && navLinks) {
     navLinks.style.display = '';
@@ -51,11 +49,32 @@ window.addEventListener('resize', () => {
   }
 });
 
-// Subtle header on scroll
+// Header on scroll
 const header = document.querySelector('.site-header');
 window.addEventListener('scroll', () => {
   if (!header) return;
   header.style.background = window.scrollY > 40
     ? 'rgba(248,249,252,0.95)'
     : 'rgba(248,249,252,0.85)';
+});
+
+// Project filters
+const filterBtns = document.querySelectorAll('.filter-btn');
+const projectCards = document.querySelectorAll('.project-card');
+
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    const filter = btn.dataset.filter;
+
+    filterBtns.forEach(b => {
+      b.classList.toggle('active', b === btn);
+      b.setAttribute('aria-selected', b === btn ? 'true' : 'false');
+    });
+
+    projectCards.forEach(card => {
+      const type = card.dataset.type;
+      const show = filter === 'all' || type === filter;
+      card.classList.toggle('is-hidden', !show);
+    });
+  });
 });
